@@ -12,6 +12,8 @@
 <a href="https://item.jd.com/14829817.html"><img src="https://raw.githubusercontent.com/alchaincyf/alchaincyf/main/assets/book-agent-skills-jd-b.jpg" alt="The printed book (Chinese) 图解Agent Skills is out now. Click to buy on JD.com" width="100%"></a>
 <!-- BOOK-PROMO-END -->
 
+> 📖 **Read Online (Official Web Edition, Chinese — TOC navigation, chapter search & mobile layout):** [Read free on huasheng.ai →](https://www.huasheng.ai/orange-books/claude-code/?utm_source=github&utm_medium=readme&utm_campaign=claude-code-orange-book)
+
 The definitive guide to Claude Code — Anthropic's terminal-native AI programming tool. From installation to shipping products, this book covers everything you need to become productive with agentic coding.
 
 Written by someone who has never written a single line of code by hand, yet built an App Store #1 paid app, published 7 technical books, and runs a 300K-follower content operation — all powered by AI.

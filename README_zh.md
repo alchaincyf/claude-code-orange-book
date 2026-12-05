@@ -12,6 +12,8 @@
 <a href="https://item.jd.com/14829817.html"><img src="https://raw.githubusercontent.com/alchaincyf/alchaincyf/main/assets/book-agent-skills-jd-b.jpg" alt="纸质书《图解Agent Skills：让AI记住你的工作方式》已上市，点击去京东购买" width="100%"></a>
 <!-- BOOK-PROMO-END -->
 
+> 📖 **在线网页版阅读（支持目录跳转、章节检索与移动端排版）**：[在 huasheng.ai 免费阅读全书 →](https://www.huasheng.ai/orange-books/claude-code/?utm_source=github&utm_medium=readme&utm_campaign=claude-code-orange-book)
+
 面向工程师与产品经理的AI编程完全指南。从安装到独立构建产品，这本书覆盖了用Claude Code进行Agent式编程你需要知道的一切。
 
 作者从未手写过一行代码，却用AI做出了App Store付费榜第一的产品、出版了7本技术书、运营着30万粉丝的自媒体矩阵。
