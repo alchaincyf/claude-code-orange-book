@@ -94,3 +94,5 @@ https://www.workbuddy.cn/space/d/cY2uZj6drEgu0MQnKRI0li
 </a>
 
 本作品采用 [CC BY-NC-SA 4.0](http://creativecommons.org/licenses/by-nc-sa/4.0/) 许可证。可自由分享和改编，但需署名、非商业性使用、相同方式共享。
+
+**花叔的其他作品**：[Bird Album 鸟类图鉴](https://birdalbum.com/zh/?utm_source=github&utm_medium=readme&utm_campaign=footer-claude-code-orange-book)，世界上每一种鸟一张插画 · [Sea Album 海洋生物图鉴](https://seaalbum.com/zh/?utm_source=github&utm_medium=readme&utm_campaign=footer-claude-code-orange-book)，按颜色和类别认海洋生物 · [全部作品](https://www.huasheng.ai/works/?utm_source=github&utm_medium=readme&utm_campaign=footer-claude-code-orange-book)
